@@ -31,7 +31,7 @@ Node* reverseLLusingSwaping(Node* head){
 Node* reverseLLusingRecursion(Node* head){
     if(head == NULL || head->next == NULL) return head;
 
-    Node* newHead = reverseLLusingRecursion( head->next )
+    Node* newHead = reverseLLusingRecursion(head->next)
     Node* front = head->next;
 
     front->next = head;
