@@ -10,7 +10,7 @@ int findDuplicate(vector<int>&arr){
         fast = arr[arr[fast]];
     }while(slow != fast)
 
-    fast = nums[0];
+    fast = arr[0];
     while(slow != fast){
         slow = arr[slow];
         fast = arr[fast]; 
