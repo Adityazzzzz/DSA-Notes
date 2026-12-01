@@ -6,7 +6,7 @@ int countsubarr(int *arr,int n,int k){
     mpp[0] = 1;
     int presum = 0,count = 0;
 
-    fot(int i=0;i<n;i++){
+    for(int i=0;i<n;i++){
         presum += arr[i];
         int rem = presum-k;
         count += mpp[rem];
