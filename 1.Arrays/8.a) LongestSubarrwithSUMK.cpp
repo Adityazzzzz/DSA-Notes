@@ -4,11 +4,11 @@ using namespace std;
 // BRUTE solu: O(N^3)
 
 // int longestSubArr(int *arr,int n){
-//     for(i=0 ->n){
-//         for(j=0 -> n){
-//             for(k=i -> j){
-//                 sum+=arr[i];
-//                 if(sum==k) maxl=max(maxl,j-i+1);
+//     for(i=0->n){
+//         for(j=0->n){
+//             for(k=i->j){
+//                 sum += arr[i];
+//                 if(sum==k) maxl = max(maxl,j-i+1);
 //             }
 //         }
 //     }
@@ -23,22 +23,22 @@ using namespace std;
 /*
 int longestSubArr(vector<long long> *arr,long long n){
     map<long long,int>mpp;
-    long long sum=0;
-    int maxl=0;
+    long long sum = 0;
+    int maxl = 0;
 
     for(int i=0;i<arr.size();i++){
-        sum=sum+arr[i];
+        sum = sum+arr[i];
         if(sum==k){
-            maxl=max(maxl,i+1);
+            maxl = max(maxl,i+1);
         }
-        long long remaining=sum-k;
+        long long remaining = sum-k;
 
         if(mpp.find(remaining) == mpp.end()){
-            mpp[sum] =i;
+            mpp[sum] = i;
         }
         else if(mpp.find(remaining) != mpp.end()){
-            int length=i-mpp[remaining];
-            maxl=max(maxl,length);
+            int length = i-mpp[remaining];
+            maxl = max(maxl,length);
         }
         
     }
@@ -56,15 +56,12 @@ int longestSubArr(vector<long long> &arr,long long n,long long k){
 
     while(right<n){
         sum = sum + arr[right];
-        
         while(sum>k && left<=right){
             sum = sum - arr[left];
             left++;
         }
         right++;
-        if(sum==k){
-            maxl = max(maxl,(long long)right-left+1);
-        }
+        if(sum==k) maxl = max(maxl,(long long)right-left+1);
     }
     return maxl; 
 }
