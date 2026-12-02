@@ -13,6 +13,7 @@ public:
         back = back1;
     }
 };
+
 Node* sorting(Node* head){
     if(head == NULL || head->next == NULL) return head;
 
