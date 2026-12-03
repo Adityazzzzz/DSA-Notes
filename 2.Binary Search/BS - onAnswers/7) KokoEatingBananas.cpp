@@ -24,6 +24,3 @@ int koko(int *arr,int n,int h){
     }
     return low;
 }
-
-
-
