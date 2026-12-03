@@ -31,4 +31,3 @@ int smallestdivisor(int *arr,int n,int days){
     }
     return low;// or return ans;
 }
-

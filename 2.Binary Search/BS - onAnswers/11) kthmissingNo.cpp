@@ -14,6 +14,3 @@ int missingKth(int *arr,int n,int k){
     }
     return low + k;  //      ******* imp ***********
 }
-
-
-
