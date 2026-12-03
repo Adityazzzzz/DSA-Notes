@@ -12,5 +12,5 @@ int missingKth(int *arr,int n,int k){
         }
         else high = mid-1;
     }
-    return low + k;  //      ******* imp ***********
+    return low + k;//******* imp ***********
 }
