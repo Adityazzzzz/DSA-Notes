@@ -2,7 +2,7 @@
 using namespace std;
 
 int search(int *arr,int n){
-    int low = 1,high = n-2;//            _ 2nd _ _ _ _ _ _ (2-last) _ 
+    int low = 1,high = n-2;//       _ 2nd _ _ _ _ _ _ (2-last) _ 
     //                                  |                 |
     if(n==1) return arr[0];
     if(arr[0]!=arr[1]) return arr[0];
