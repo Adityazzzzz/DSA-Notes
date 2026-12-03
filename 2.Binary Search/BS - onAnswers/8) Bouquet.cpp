@@ -3,7 +3,7 @@ using namespace std;
 
 bool func(vector<int>&bloomDay,int day,int m,int k){
     int cnt = 0;
-    for(int x : bloomDay){
+    for(int x:bloomDay){
         if(x <= day){
             cnt++;
             if(cnt == k){
@@ -21,7 +21,7 @@ int minDays(vector<int>& bloomDay,int m,int k){
     int r = *max_element(bloomDay.begin(),bloomDay.end());
     int result = -1;
     while(l<=r){
-        int mid = l +(r-l)/2;
+        int mid = l + (r-l)/2;
         if(func(bloomDay,mid,m,k)){
             result = mid;
             r = mid-1;
