@@ -37,4 +37,44 @@ public:
     int func(int l,int r){
         return query(r) - query(l-1);
     }
-}
+};
+
+class SegmentTree{
+    vector<int>seg;
+    vector<int>&arr;
+public:
+    SegmentTree(vector<int>&a):arr(a){
+        seg.resize(4*a.size());
+    }
+
+    void build(int i,int low,int high){
+        if(low==high){
+            seg[i] = arr[low];
+            return;
+        }
+
+        int mid = (low+high)/2;
+        build(2*i+1,low,mid);
+        build(2*i+2,mid+1,high);
+
+        seg[i] = min(seg[2*i+1],seg[2*i+2]);
+    }
+
+    int query(int i,int low,int high,int l,int r){
+        if(l<=low && high<=r) return seg[i];
+        if(l<high || low>r) return INT_MAX;
+
+        int mid = (low+high)/2;
+        int left = query(2*ind+1,low,mid,l,r);
+        int right = query(2*ind+2,mid+1,high,l,r);
+ 
+        return min(left,right);
+    }
+
+    // void pointupdate(){
+
+    // }
+    // void rangeupdate(){
+
+    // }
+};
