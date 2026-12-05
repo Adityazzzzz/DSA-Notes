@@ -78,3 +78,14 @@ public:
 
     // }
 };
+
+
+// class DigitDP{
+//     int func(){
+
+//     }
+//     int cal(int n){
+//         string s = to_string(n);
+//         func(index,tight)
+//     }
+// }
