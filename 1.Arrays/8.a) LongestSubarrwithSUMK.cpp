@@ -18,7 +18,7 @@ using namespace std;
 
 // BETTER solu: applicable for both when arr contains zeroes or negatives
 
-// O( n * logn) .. logn because we use map
+// O(n*logn) .. logn because we use map
 // O(n)
 /*
 int longestSubArr(vector<long long> *arr,long long n){
