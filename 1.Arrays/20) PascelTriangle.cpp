@@ -3,7 +3,7 @@ using namespace std;
 
 // when we are given row and column : n and r ,respectively.
 // O(n) and O(1)
-int combination(int x,int y){   // x=n-1 & y=r-1;
+int combination(int x,int y){// x=n-1 & y=r-1;
     int ans = 1;
     for(int i=0;i<y;i++){
         ans = ans*(x-i);
