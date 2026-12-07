@@ -30,7 +30,7 @@ int maxsum(Node* temp,int maxi){
 
     maxi = max(maxi,(ls+rs+temp->data));
 
-    return max(ls,rs)+temp->data
+    return max(ls,rs) + temp->data
 }
 
 
