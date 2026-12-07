@@ -17,10 +17,10 @@ public:
 // height of tree
 int maxDepth(TreeNode* root){
     if(!root) return 0;
-    int lh = maxDepth(root->left);
-    int rh = maxDepth(root->right);
+    int l = maxDepth(root->left);
+    int r = maxDepth(root->right);
     
-    return 1 + max(lh,rh);
+    return 1 + max(l,r);
 }
 
 
@@ -31,11 +31,11 @@ bool balancedHeigth(Node* root){
 int dfsHeight(Node* root){
     if(root == NULL) return 0;
 
-    int lh = dfsHeight(root->left);
-    int rh = dfsHeight(root->right);
+    int l = dfsHeight(root->left);
+    int r = dfsHeight(root->right);
 
-    if(abs(lh-rh) > 1) return -1;
-    return max(lh,rh) + 1;
+    if(abs(l-r) > 1) return -1;
+    return max(l,r) + 1;
 }
 
 
@@ -43,9 +43,9 @@ int dfsHeight(Node* root){
 int diameter(Node* root,int maxi){
     if(root==NULL) return 0;
 
-    int lh = diameter(root->left,maxi);
-    int rh = diameter(root->right,maxi);
-    maxi = max(maxi,lh+rh);
+    int l = diameter(root->left,maxi);
+    int r = diameter(root->right,maxi);
+    maxi = max(maxi,l+r);
     
-    return 1 + max(lh,rh)
+    return 1 + max(l,r)
 }
