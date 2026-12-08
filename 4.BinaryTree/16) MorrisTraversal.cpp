@@ -27,7 +27,7 @@ vector<int>morrisInorder(Node* root){
             Node* prev = curr->left;
             while(prev->right != NULL && prev->right != curr){
                 prev = prev->right;
-            } 
+            }
             if(prev->right == NULL){
                 prev->right = curr; //making thread if not exist already
                 curr = curr->left;
