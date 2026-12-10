@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-cclass Node{
+class Node{
 public:
     int data;
     Node* right;
